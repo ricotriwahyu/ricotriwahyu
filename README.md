@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Rico Tri Wahyu 👋</h1>
 <p align="center">
-  <b>Backend Developer</b> · API & QA Automation · Security-minded<br>
-  Information Systems graduate (GPA 3.98) based in Indonesia 🇮🇩
+  <b>Backend Developer</b> · API & QA Automation · Security-minded
 </p>
 
 ---
