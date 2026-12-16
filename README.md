@@ -46,6 +46,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🗺️ [**indonesia-monitor**](https://github.com/ricotriwahyu/indonesia-monitor) | Real-time Indonesia dashboard, REST API and MCP server. It shows BMKG earthquakes on a map, weather for 12 cities, food prices from Badan Pangan Nasional, rupiah exchange rates and air quality, with caching and light/dark mode. | TypeScript · Express 5 · MCP SDK · Leaflet · Vitest |
 | 📬 [**applytrack**](https://github.com/ricotriwahyu/applytrack) | Self-hosted job application tracker. It syncs JobStreet, LinkedIn, Kalibrr and Glints emails over IMAP, classifies them (Indonesian and English) and shows the pipeline as a drag-and-drop kanban with stats. | Node.js · Express 5 · SQLite · IMAP · Vanilla JS |
 | 🌋 [**nusantara-mcp**](https://github.com/ricotriwahyu/nusantara-mcp) | MCP server that gives Claude and other AI assistants live Indonesian data: BMKG earthquakes and village-level weather forecasts, plus Kemendagri region codes. | TypeScript · MCP SDK · Zod · Vitest |
 | 🏦 [**insurance-claim-api**](https://github.com/ricotriwahyu/insurance-claim-api) | REST API for insurance policies and the claim workflow. It has a role-based state machine, an audit trail, document upload and Swagger docs, with 43 tests in CI. | Node.js · Express 5 · JWT · Zod · SQLite · Docker |
