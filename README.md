@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Rico Tri Wahyu 👋</h1>
 <p align="center">
-  <b>Backend Developer</b> · API & QA Automation · Security-minded
+  <b>Full Stack Developer</b> · API & QA Automation · Security-minded
 </p>
 
 ---
 
 ### About me
 
-- 🛠️ I build **REST APIs and back-office systems** with Node.js, PHP and Python, and I keep them tested.
+- 🛠️ I build **full-stack web apps and REST APIs** with Node.js, PHP and Python, and I keep them tested.
 - 🧪 I write **automated tests** with Jest, Postman/Newman and Playwright, and run them in CI.
 - 🛡️ I have a background in **IT support, networking (MikroTik) and pentesting**, so I design with security in mind and like building blue-team tooling.
 - 🏛️ I've shipped systems for government offices: an e-archive for the **Bidang Hukum Polda Kalbar** and the **SIPADI** app at BPKAD Kubu Raya.
