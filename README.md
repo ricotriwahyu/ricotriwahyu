@@ -50,7 +50,6 @@
 | 🏦 [**insurance-claim-api**](https://github.com/ricotriwahyu/insurance-claim-api) | REST API for insurance policies and the claim workflow. It has a role-based state machine, an audit trail, document upload and Swagger docs, with 43 tests in CI. | Node.js · Express 5 · JWT · Zod · SQLite · Docker |
 | 🧪 [**insurance-claim-api-tests**](https://github.com/ricotriwahyu/insurance-claim-api-tests) | Black-box test automation for that API: 115 Postman assertions and 23 Playwright tests covering lifecycle, access control, JWT tampering and injection. | Postman/Newman · Playwright · GitHub Actions |
 | 🛡️ [**log-sentinel**](https://github.com/ricotriwahyu/log-sentinel) | Security log analyser for Nginx and SSH logs. It detects brute force, SQLi/XSS, scanning and Log4Shell, maps findings to MITRE ATT&CK, and outputs HTML reports and Telegram alerts. | Python · pytest · no dependencies |
-| 📚 [**perpus-cakrawala**](https://github.com/ricotriwahyu/perpus-cakrawala) | Library management system with JWT auth, book circulation and real-time charts. | TypeScript |
 
 ### Experience highlights
 
