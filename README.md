@@ -69,4 +69,4 @@
 
 ---
 
-<p align="center"><i>Open to backend, QA automation and security roles. Let's connect!</i></p>
+<p align="center"><i>Open to full stack, backend, QA automation and security roles. Let's connect!</i></p>
