@@ -46,9 +46,12 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| 📬 [**applytrack**](https://github.com/ricotriwahyu/applytrack) | Self-hosted job application tracker. It syncs JobStreet, LinkedIn, Kalibrr and Glints emails over IMAP, classifies them (Indonesian and English) and shows the pipeline as a drag-and-drop kanban with stats. | Node.js · Express 5 · SQLite · IMAP · Vanilla JS |
+| 🌋 [**nusantara-mcp**](https://github.com/ricotriwahyu/nusantara-mcp) | MCP server that gives Claude and other AI assistants live Indonesian data: BMKG earthquakes and village-level weather forecasts, plus Kemendagri region codes. | TypeScript · MCP SDK · Zod · Vitest |
 | 🏦 [**insurance-claim-api**](https://github.com/ricotriwahyu/insurance-claim-api) | REST API for insurance policies and the claim workflow. It has a role-based state machine, an audit trail, document upload and Swagger docs, with 43 tests in CI. | Node.js · Express 5 · JWT · Zod · SQLite · Docker |
 | 🧪 [**insurance-claim-api-tests**](https://github.com/ricotriwahyu/insurance-claim-api-tests) | Black-box test automation for that API: 115 Postman assertions and 23 Playwright tests covering lifecycle, access control, JWT tampering and injection. | Postman/Newman · Playwright · GitHub Actions |
 | 🛡️ [**log-sentinel**](https://github.com/ricotriwahyu/log-sentinel) | Security log analyser for Nginx and SSH logs. It detects brute force, SQLi/XSS, scanning and Log4Shell, maps findings to MITRE ATT&CK, and outputs HTML reports and Telegram alerts. | Python · pytest · no dependencies |
+| 🇮🇩 [**awesome-indonesia-tech**](https://github.com/ricotriwahyu/awesome-indonesia-tech) | Curated, link-checked list for developers in Indonesia: engineering blogs, public APIs and open data, Bahasa Indonesia learning, communities and IT jobs. | Markdown · lychee · GitHub Actions |
 
 ### Experience highlights
 
