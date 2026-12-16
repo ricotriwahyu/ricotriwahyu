@@ -1,0 +1,71 @@
+<h1 align="center">Hi, I'm Rico Tri Wahyu 👋</h1>
+<p align="center">
+  <b>Backend Developer</b> · API & QA Automation · Security-minded<br>
+  Information Systems graduate (GPA 3.98) based in Indonesia 🇮🇩
+</p>
+
+---
+
+### About me
+
+- 🛠️ I build **REST APIs and back-office systems** with Node.js, PHP and Python, and I keep them tested.
+- 🧪 I write **automated tests** with Jest, Postman/Newman and Playwright, and run them in CI.
+- 🛡️ I have a background in **IT support, networking (MikroTik) and pentesting**, so I design with security in mind and like building blue-team tooling.
+- 🏛️ I've shipped systems for government offices: an e-archive for the **Bidang Hukum Polda Kalbar** and the **SIPADI** app at BPKAD Kubu Raya.
+- 📜 **BNSP-certified** Programmer Analyst (Analis Program).
+
+### Tech stack
+
+**Backend:** 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Data:** 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Testing & QA:** 
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**DevOps & Tools:** 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🏦 [**insurance-claim-api**](https://github.com/ricotriwahyu/insurance-claim-api) | REST API for insurance policies and the claim workflow. It has a role-based state machine, an audit trail, document upload and Swagger docs, with 43 tests in CI. | Node.js · Express 5 · JWT · Zod · SQLite · Docker |
+| 🧪 [**insurance-claim-api-tests**](https://github.com/ricotriwahyu/insurance-claim-api-tests) | Black-box test automation for that API: 115 Postman assertions and 23 Playwright tests covering lifecycle, access control, JWT tampering and injection. | Postman/Newman · Playwright · GitHub Actions |
+| 🛡️ [**log-sentinel**](https://github.com/ricotriwahyu/log-sentinel) | Security log analyser for Nginx and SSH logs. It detects brute force, SQLi/XSS, scanning and Log4Shell, maps findings to MITRE ATT&CK, and outputs HTML reports and Telegram alerts. | Python · pytest · no dependencies |
+| 📚 [**perpus-cakrawala**](https://github.com/ricotriwahyu/perpus-cakrawala) | Library management system with JWT auth, book circulation and real-time charts. | TypeScript |
+
+### Experience highlights
+
+- **Frontend Developer**, Bidang Hukum Polda Kalbar (2023): e-archive system for legal documents.
+- **Backend Developer**, E-Wash Car Pontianak (2022): backend for a car-wash service web app.
+- **Full-stack Developer**, finance web app (2022).
+- **IT Intern**, BPKAD Kubu Raya (2021): built and supported the SIPADI application.
+
+### GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ricotriwahyu&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricotriwahyu&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+---
+
+<p align="center"><i>Open to backend, QA automation and security roles. Let's connect!</i></p>
